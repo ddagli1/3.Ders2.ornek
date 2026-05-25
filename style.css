@@ -1,0 +1,28 @@
+/* Üstteki kırmızı yazı */
+.ust-yazi {
+    font-size: 24px;
+    color: red;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Genel Tablo Ayarları */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Tüm hücrelerin ortak özellikleri */
+th, td {
+    border: 3px solid red; /* Kırmızı kalın çizgiler */
+    padding: 20px;
+    font-size: 18px;
+    width: 33%;
+    height: 60px;
+}
+
+/* Başlık hücrelerinin arka planı */
+th {
+    background-color: #f2f2f2;
+}
